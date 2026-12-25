@@ -1,5 +1,9 @@
 # AI Acknowledgments
 
+**New here?** The **[Installation Guide](INSTALLATION-GUIDE.md)**
+covers installing Lampy and maps the companion repositories — the
+connectors, tools, and content projects.
+
 This work — the R Theory manuscripts and their audits, the Lampy
 platform, the Bible database and translation site, and the verified
 genealogy — is produced by one human researcher working with several
