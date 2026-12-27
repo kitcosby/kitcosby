@@ -108,7 +108,7 @@ and understanding the system.
 |---|---|---|
 | [lampy-installer](https://github.com/kitcosby/lampy-installer) | The Windows installer (Section 1) | Download `install-v2.ps1` and run it |
 | [lampy-single](https://github.com/kitcosby/lampy-single) | The all-in-one stack as a single Docker image — the source the WSL system is built from | `docker pull kitcosby/lampy-single:latest`, or build it yourself (below) |
-| [lampy-deps](https://github.com/kitcosby/lampy-deps) | Build dependencies: the Python wheelhouse and the Ollama distribution mirror | Get all `.partNN` files from the `build-deps-v1` release and concatenate them in order; needed only to build lampy-single from source |
+| [lampy-deps](https://github.com/kitcosby/lampy-deps) | Build dependencies: the Python wheelhouse and the Ollama distribution mirror | Its README links the `build-deps-v1` parts (currently hosted on the legacy mirror — the repo's own release is still empty); download all `.partNN` files, concatenate in order, verify the MD5; needed only to build lampy-single from source |
 | [lampy-admin](https://github.com/kitcosby/lampy-admin) | The administration console — service health, logs, restarts, database browser, mail admin, Gwen chat, Ollama model management; also home of the VM watcher | Ships inside the Lampy image and runs in the distro (web on `127.0.0.1:8090`, SSH admin on `8022`) — no separate install; the repo holds its source and docs |
 | [lampy-temp-backup](https://github.com/kitcosby/lampy-temp-backup) | A verified backup/reference copy of the forum-stack codebase | Reference only — don't install from it; active development is in lampy-single, lampy-installer, and lampy-admin |
 
